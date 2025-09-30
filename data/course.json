@@ -1,0 +1,56 @@
+{
+  "term": "Spring",
+  "year": "2009",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Business",
+      "Information Technology"
+    ],
+    [
+      "Business",
+      "Health Care Management"
+    ],
+    [
+      "Health and Medicine",
+      "Biomedical Enterprise"
+    ]
+  ],
+  "legacy_uid": "858f9f21-6041-a534-446d-6e35fff1f035",
+  "instructors": {
+    "content": [
+      "753ecf37-9d22-98bd-9cc1-5ac8e54dffdc",
+      "e2b312d0-5113-f314-42c3-c3689e5d81e7",
+      "be833478-ccad-54bc-d395-5adf1469f19f",
+      "0aabd3be-b801-a1e1-a78a-9c18a74e9c29"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "52daf58a-3daa-cb15-84b5-bb06a26c111d",
+    "website": "hst-921-information-technology-in-the-health-care-system-of-the-future-spring-2009"
+  },
+  "course_title": "Information Technology in the Health Care System of the Future",
+  "hide_download": true,
+  "course_description": "This innovative, trans-faculty subject teaches how information technologies (IT) are reshaping and redefining the health care marketplace through improved economies of scale, greater technical efficiencies in the delivery of care to patients, advanced tools for patient education and self-care, network integrated decision support tools for clinicians, and the emergence of e-commerce in health care. Student tutorials provide an opportunity for interactive discussion. Interdisciplinary project teams comprised of Harvard and MIT graduate students in medicine, business, law, education, engineering, computer science, public health, and government collaborate to design innovative IT applications. Projects are presented during the final class.\n\nStarting in Spring 2010, this course will be titled _Enabling Technology Innovation in Healthcare and the Life Sciences_.\n",
+  "department_numbers": [
+    "HST"
+  ],
+  "extra_course_numbers": "HST.922",
+  "primary_course_number": "HST.921",
+  "course_image_thumbnail": {
+    "content": "7df94e52-c5ad-36b3-1b54-906aceaf07b8",
+    "website": "hst-921-information-technology-in-the-health-care-system-of-the-future-spring-2009"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Lecture Notes",
+    "Projects"
+  ],
+  "site_uid": "998c6ed6-c1e7-4e06-90ad-6666d2512c48",
+  "site_short_id": "hst.921-spring-2009",
+  "site_url_path": "courses/hst-921-information-technology-in-the-health-care-system-of-the-future-spring-2009",
+  "title": "Course Metadata"
+}
